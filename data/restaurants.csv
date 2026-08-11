@@ -1,0 +1,49 @@
+restaurant_id,restaurant_name,city,cuisine,restaurant_rating
+R001,Hyderabad Biryani House,Hyderabad,Biryani,4.9
+R002,Hyderabad Spice Kitchen,Hyderabad,North Indian,4.4
+R003,Hyderabad Dosa Corner,Hyderabad,South Indian,4.5
+R004,Hyderabad Pizza Hub,Hyderabad,Italian,4.7
+R005,Hyderabad Wok Express,Hyderabad,Chinese,4.2
+R006,Hyderabad Cafe Delight,Hyderabad,Cafe,4.6
+R007,Bangalore Biryani House,Bangalore,Biryani,4.4
+R008,Bangalore Spice Kitchen,Bangalore,North Indian,4.2
+R009,Bangalore Dosa Corner,Bangalore,South Indian,4.2
+R010,Bangalore Pizza Hub,Bangalore,Italian,3.5
+R011,Bangalore Wok Express,Bangalore,Chinese,4.2
+R012,Bangalore Cafe Delight,Bangalore,Cafe,3.6
+R013,Chennai Biryani House,Chennai,Biryani,3.5
+R014,Chennai Spice Kitchen,Chennai,North Indian,4.2
+R015,Chennai Dosa Corner,Chennai,South Indian,3.7
+R016,Chennai Pizza Hub,Chennai,Italian,4.1
+R017,Chennai Wok Express,Chennai,Chinese,4.1
+R018,Chennai Cafe Delight,Chennai,Cafe,4.2
+R019,Mumbai Biryani House,Mumbai,Biryani,3.8
+R020,Mumbai Spice Kitchen,Mumbai,North Indian,4.4
+R021,Mumbai Dosa Corner,Mumbai,South Indian,4.1
+R022,Mumbai Pizza Hub,Mumbai,Italian,4.3
+R023,Mumbai Wok Express,Mumbai,Chinese,3.7
+R024,Mumbai Cafe Delight,Mumbai,Cafe,4.0
+R025,Delhi Biryani House,Delhi,Biryani,4.5
+R026,Delhi Spice Kitchen,Delhi,North Indian,4.4
+R027,Delhi Dosa Corner,Delhi,South Indian,3.8
+R028,Delhi Pizza Hub,Delhi,Italian,3.9
+R029,Delhi Wok Express,Delhi,Chinese,3.8
+R030,Delhi Cafe Delight,Delhi,Cafe,3.9
+R031,Pune Biryani House,Pune,Biryani,3.6
+R032,Pune Spice Kitchen,Pune,North Indian,4.1
+R033,Pune Dosa Corner,Pune,South Indian,4.3
+R034,Pune Pizza Hub,Pune,Italian,3.8
+R035,Pune Wok Express,Pune,Chinese,4.1
+R036,Pune Cafe Delight,Pune,Cafe,4.0
+R037,Vijayawada Biryani House,Vijayawada,Biryani,4.5
+R038,Vijayawada Spice Kitchen,Vijayawada,North Indian,3.9
+R039,Vijayawada Dosa Corner,Vijayawada,South Indian,3.9
+R040,Vijayawada Pizza Hub,Vijayawada,Italian,3.8
+R041,Vijayawada Wok Express,Vijayawada,Chinese,3.7
+R042,Vijayawada Cafe Delight,Vijayawada,Cafe,4.3
+R043,Visakhapatnam Biryani House,Visakhapatnam,Biryani,4.1
+R044,Visakhapatnam Spice Kitchen,Visakhapatnam,North Indian,4.1
+R045,Visakhapatnam Dosa Corner,Visakhapatnam,South Indian,4.5
+R046,Visakhapatnam Pizza Hub,Visakhapatnam,Italian,4.6
+R047,Visakhapatnam Wok Express,Visakhapatnam,Chinese,3.5
+R048,Visakhapatnam Cafe Delight,Visakhapatnam,Cafe,4.3

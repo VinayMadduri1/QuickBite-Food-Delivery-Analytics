@@ -1,0 +1,34 @@
+// Create each measure below in Power BI Desktop.
+
+Total Orders =
+COUNTROWS('orders')
+
+Total Revenue =
+CALCULATE(
+    SUMX('orders', 'orders'[order_value] - 'orders'[discount] + 'orders'[delivery_fee]),
+    'orders'[order_status] = "Delivered"
+)
+
+Average Order Value =
+AVERAGE('orders'[order_value])
+
+Total Customers =
+DISTINCTCOUNT('orders'[customer_id])
+
+Cancellation Rate =
+DIVIDE(
+    CALCULATE(COUNTROWS('orders'), 'orders'[order_status] = "Cancelled"),
+    [Total Orders]
+)
+
+Average Delivery Time =
+CALCULATE(
+    AVERAGE('orders'[delivery_time_minutes]),
+    'orders'[order_status] = "Delivered"
+)
+
+Average Customer Rating =
+CALCULATE(
+    AVERAGE('orders'[customer_rating]),
+    'orders'[order_status] = "Delivered"
+)
